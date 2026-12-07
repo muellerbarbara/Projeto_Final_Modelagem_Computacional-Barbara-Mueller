@@ -1,0 +1,37 @@
+# Credenciais
+.env
+.env.*
+*credentials*
+*secrets*
+.cdsapirc
+
+# Arquivos temporarios
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.cache/
+.DS_Store
+
+# Dados originais - publicacao ainda nao autorizada
+data/videos/
+data/frames/
+data/imagens_selecionadas/
+data/dataset/
+
+# Pesos adicionais
+models/last.pt
+sam_b.pt
+yolov8n.pt
+
+# Figuras com imagens jornalisticas
+results/figures/comparacao_segmentacao_frame43.png
+results/figures/segmentacao_seis_frames.png
+results/figures/validacao_cortes.png
+results/training/*.jpg
+results/training/*.png
+
+# Backups
+*.zip
+
+# Notebook duplicado na raiz
+/analise_pluma_final.ipynb

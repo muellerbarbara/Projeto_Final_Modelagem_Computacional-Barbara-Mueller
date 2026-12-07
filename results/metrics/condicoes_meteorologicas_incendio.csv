@@ -1,0 +1,2 @@
+data,local,horario_local_aproximado,horario_utc_aproximado,u10_ms,v10_ms,velocidade_vento_ms,velocidade_vento_kmh,direcao_destino_graus,direcao_origem_graus,temperatura_celsius,fonte,metodo
+2026-06-04,Sinop - MT,13:50,17:50,-3.840154,1.0992584,3.99439,14.379804,285.97397,105.97397,32.724712,Copernicus ERA5,Media espacial e interpolacao temporal linear

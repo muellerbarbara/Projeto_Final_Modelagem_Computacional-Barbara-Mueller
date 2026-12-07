@@ -1,0 +1,2 @@
+frame,tempo_segundos,metodo,area_pixels,largura_pixels,altura_pixels,centroide_x,centroide_y,razao_largura_altura,orientacao_graus,proporcao_imagem_pct
+43,1.4333333333333333,SAM com caixa manual,146055,978,323,775.1881072198829,119.08878847009689,3.027863777089783,7.4882784,15.847981770833334
